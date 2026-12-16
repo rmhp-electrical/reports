@@ -166,12 +166,43 @@
                             </thead>
                             <tbody>
                               
-                                <tr>
-                                  <td colspan=2 class="text-center">No Data</td>
-                                </tr>
+                                
+                                  <tr>
+                                    <td>OT 1</td>
+                                    <td>24V glass relays in drive panel changed and tested (15 nos)</td>
+                                  </tr>
+                                
+                                  <tr>
+                                    <td>OP 10</td>
+                                    <td>D4 motor changing and testing done kept in circuit</td>
+                                  </tr>
+                                
+                                  <tr>
+                                    <td>OP 9  and 10</td>
+                                    <td>Panel and Motor side ppm done</td>
+                                  </tr>
+                                
+                                  <tr>
+                                    <td>OP 3  and 4</td>
+                                    <td>trolley line inspection done</td>
+                                  </tr>
+                                
+                                  <tr>
+                                    <td>CO 2</td>
+                                    <td>Belts way switches  installed 2 nos</td>
+                                  </tr>
+                                
                               
                             </tbody>
                           </table>
+                          
+                          <div class="row">
+                            <div class="d-flex flex-row-reverse">
+                              <div class="p-2">
+                                <b><i>Entered by : T V Ramana</i></b>
+                              </div>
+                            </div>
+                          </div>
                           
                         </div>
                       </div>
@@ -432,7 +463,7 @@
                       <div class="container container-fluid ">
                         <div style='font-size:1.2em;' class="text-end">
                           
-                            <b><i><u>Incharge(s) : No Data</u></i></b>
+                            <b><i><u>Incharge(s) : Amit Roy</u></i></b>
                           
                         </div>
                         <table class="table table-success table-striped ">
@@ -447,9 +478,183 @@
                           </thead>
                           <tbody>
                             
-                            <tr>
-                              <td colspan="7" class="text-center">No Data</td>
-                            </tr>
+                              
+                                <tr>
+                                  <td rowspan="1">OHP</td>
+                                  <td rowspan="1">VF-10A</td>
+                                  <td class="text-wrap" rowspan="1">Reported tripped</td>
+                                  <td class="text-wrap" rowspan="1">OLR acted.Reset done</td>
+                                  <td>
+                                    14:40:00
+                                  </td>
+                                  <td>
+                                    14:50:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">OHP</td>
+                                  <td rowspan="1">TT-1</td>
+                                  <td class="text-wrap" rowspan="1">Reported not moving</td>
+                                  <td class="text-wrap" rowspan="1">MPCB tripped in Lc-7 due to CRD cable insulation found damaged.Tapping done and tested okay</td>
+                                  <td>
+                                    20:30:00
+                                  </td>
+                                  <td>
+                                    20:50:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">IOSA</td>
+                                  <td rowspan="1">LnT  WOBR</td>
+                                  <td class="text-wrap" rowspan="1">Reported no power</td>
+                                  <td class="text-wrap" rowspan="1">Operator pressed emergency due to which breaker tripped</td>
+                                  <td>
+                                    20:30:00
+                                  </td>
+                                  <td>
+                                    20:45:00
+                                  </td>
+                                  <td rowspan="1">Operator problem</td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">CHP</td>
+                                  <td rowspan="1">SCR-8 on CC-111</td>
+                                  <td class="text-wrap" rowspan="1">B/C not running</td>
+                                  <td class="text-wrap" rowspan="1">No problem found.Communication bit bypassed and tested and removed after testing</td>
+                                  <td>
+                                    15:40:00
+                                  </td>
+                                  <td>
+                                    16:00:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">CHP</td>
+                                  <td rowspan="1">SCR-5 on CC-32</td>
+                                  <td class="text-wrap" rowspan="1">LT not taking place</td>
+                                  <td class="text-wrap" rowspan="1">PCRD tension acted.Released and tested okay</td>
+                                  <td>
+                                    16:16:00
+                                  </td>
+                                  <td>
+                                    16:30:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">CHP</td>
+                                  <td rowspan="1">CC-47</td>
+                                  <td class="text-wrap" rowspan="1">Drive picking up without command after S/D normalization </td>
+                                  <td class="text-wrap" rowspan="1">Checked and found drive tripping on CD-2 fault.Changed to DOL and tested okay</td>
+                                  <td>
+                                    17:30:00
+                                  </td>
+                                  <td>
+                                    18:30:00
+                                  </td>
+                                  <td rowspan="1">Drive to be checked.</td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">CHP</td>
+                                  <td rowspan="1">CC-46 on CC-47</td>
+                                  <td class="text-wrap" rowspan="1">Reported not running</td>
+                                  <td class="text-wrap" rowspan="1">Checked and found OLR bit not coming to I/O after changing to DOL.Bit bypassed and tested okay</td>
+                                  <td>
+                                    19:30:00
+                                  </td>
+                                  <td>
+                                    20:00:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">CHP</td>
+                                  <td rowspan="1">SCR-9 on CC-104</td>
+                                  <td class="text-wrap" rowspan="1">Slewing not taking place</td>
+                                  <td class="text-wrap" rowspan="1">Pump MCCB tripped.Made on and tested okay</td>
+                                  <td>
+                                    20:45:00
+                                  </td>
+                                  <td>
+                                    21:00:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">CHP</td>
+                                  <td rowspan="1">Cc-56</td>
+                                  <td class="text-wrap" rowspan="1">PC acted</td>
+                                  <td class="text-wrap" rowspan="1">PC switch problem.Bypassed at switch and given clearance</td>
+                                  <td>
+                                    16:15:00
+                                  </td>
+                                  <td>
+                                    16:30:00
+                                  </td>
+                                  <td rowspan="1">To be replaced</td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">CHP</td>
+                                  <td rowspan="1">CC-18</td>
+                                  <td class="text-wrap" rowspan="1">ZSS acted</td>
+                                  <td class="text-wrap" rowspan="1">Material jamming found.</td>
+                                  <td>
+                                    18:20:00
+                                  </td>
+                                  <td>
+                                    18:30:00
+                                  </td>
+                                  <td rowspan="1">Informed to operation</td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">OHP</td>
+                                  <td rowspan="1">CO-38B</td>
+                                  <td class="text-wrap" rowspan="1">Reported drive not healthy</td>
+                                  <td class="text-wrap" rowspan="1">Checked and found MCCB healthy contact wire came out of TB.Connected and tested okay</td>
+                                  <td>
+                                    18:40:00
+                                  </td>
+                                  <td>
+                                    18:50:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
                             
                           </tbody>
                         </table>
