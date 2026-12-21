@@ -445,7 +445,7 @@
                       <div class="container container-fluid ">
                         <div style='font-size:1.2em;' class="text-end">
                           
-                            <b><i><u>Incharge(s) : No Data</u></i></b>
+                            <b><i><u>Incharge(s) : Nagendra Midde</u></i></b>
                           
                         </div>
                         <table class="table table-success table-striped ">
@@ -460,9 +460,71 @@
                           </thead>
                           <tbody>
                             
-                            <tr>
-                              <td colspan="7" class="text-center">No Data</td>
-                            </tr>
+                              
+                                <tr>
+                                  <td rowspan="1">CHP</td>
+                                  <td rowspan="1">S 1 on CC 36 </td>
+                                  <td class="text-wrap" rowspan="1">B/C contactor problem</td>
+                                  <td class="text-wrap" rowspan="1">Replaced </td>
+                                  <td>
+                                    22:00:00
+                                  </td>
+                                  <td>
+                                    00:30:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">CHP</td>
+                                  <td rowspan="1">SCR 3 on CC 35 LT </td>
+                                  <td class="text-wrap" rowspan="1">M1 trip</td>
+                                  <td class="text-wrap" rowspan="1">Reset</td>
+                                  <td>
+                                    23:20:00
+                                  </td>
+                                  <td>
+                                    23:30:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">CHP</td>
+                                  <td rowspan="1">SCR 5 on CC 32 B/C </td>
+                                  <td class="text-wrap" rowspan="1">Signal problem</td>
+                                  <td class="text-wrap" rowspan="1">Power recycled </td>
+                                  <td>
+                                    01:20:00
+                                  </td>
+                                  <td>
+                                    01:35:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">WT</td>
+                                  <td rowspan="1">OP7 </td>
+                                  <td class="text-wrap" rowspan="1">Communication problem</td>
+                                  <td class="text-wrap" rowspan="1">Power recycled </td>
+                                  <td>
+                                    05:00:00
+                                  </td>
+                                  <td>
+                                    05:15:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
                             
                           </tbody>
                         </table>
