@@ -33,57 +33,12 @@
                             </thead>
                             <tbody>
                               
-                                
-                                  <tr>
-                                    <td>om-16,1-141lc3,1-141lc4,lc7 RIO</td>
-                                    <td>io racks ppm is done.</td>
-                                  </tr>
-                                
-                                  <tr>
-                                    <td>cr-2 panel job.</td>
-                                    <td>CT fixing and bus bar fixing job is under progress.</td>
-                                  </tr>
-                                
-                                  <tr>
-                                    <td>brc-2 on co-28</td>
-                                    <td>removed LT motor overhauling is done, bearing replaced, and Installed at M6, termination to be done and trail taken.</td>
-                                  </tr>
-                                
-                                  <tr>
-                                    <td>Misc</td>
-                                    <td>1)co-84 pullchord kept in circuit.
-2) brc-1,brc-5,tbs-5,tbs-3,wbr-4 LT brakes and motors inspection is done.
-3) co-17 and co-25 spare motor shifted to head end after coupling is fixed.
-</td>
-                                  </tr>
-                                
-                                  <tr>
-                                    <td>co-78,85,87 ; co-44 and 49 hoists ; rsco-9a</td>
-                                    <td>motor and panel side ppm is done.
-rsco-9a pullchord checked and restored in circuit.</td>
-                                  </tr>
-                                
-                                  <tr>
-                                    <td>BRC-3 ON Co-34</td>
-                                    <td>shifted from co-34 to 33m.</td>
-                                  </tr>
-                                
-                                  <tr>
-                                    <td>cbms on co-2a</td>
-                                    <td>bypass provision has been provided in OCR HMI</td>
-                                  </tr>
-                                
+                                <tr>
+                                  <td colspan=2 class="text-center">No Data</td>
+                                </tr>
                               
                             </tbody>
                           </table>
-                          
-                          <div class="row">
-                            <div class="d-flex flex-row-reverse">
-                              <div class="p-2">
-                                <b><i>Entered by : Amit Roy</i></b>
-                              </div>
-                            </div>
-                          </div>
                           
                         </div>
                       </div>
@@ -106,12 +61,28 @@ rsco-9a pullchord checked and restored in circuit.</td>
                             </thead>
                             <tbody>
                               
-                                <tr>
-                                  <td colspan=2 class="text-center">No Data</td>
-                                </tr>
+                                
+                                  <tr>
+                                    <td>Sump pump at LC 13</td>
+                                    <td>Overhauling done and trail run taken</td>
+                                  </tr>
+                                
+                                  <tr>
+                                    <td>CC 18</td>
+                                    <td>Motor realigned after adjusting the gap between input  coupling shafts</td>
+                                  </tr>
+                                
                               
                             </tbody>
                           </table>
+                          
+                          <div class="row">
+                            <div class="d-flex flex-row-reverse">
+                              <div class="p-2">
+                                <b><i>Entered by : M Srinivas</i></b>
+                              </div>
+                            </div>
+                          </div>
                           
                         </div>
                       </div>
@@ -134,33 +105,12 @@ rsco-9a pullchord checked and restored in circuit.</td>
                             </thead>
                             <tbody>
                               
-                                
-                                  <tr>
-                                    <td>CC 2  and  3</td>
-                                    <td>Base plates welding done for Belts way switches installation</td>
-                                  </tr>
-                                
-                                  <tr>
-                                    <td>OT 3  series</td>
-                                    <td>Panel blowing and ppm done</td>
-                                  </tr>
-                                
-                                  <tr>
-                                    <td>MIS</td>
-                                    <td>3*1.5 cu cable laid from DELTA PLC to Voltas I/C panel  </td>
-                                  </tr>
-                                
+                                <tr>
+                                  <td colspan=2 class="text-center">No Data</td>
+                                </tr>
                               
                             </tbody>
                           </table>
-                          
-                          <div class="row">
-                            <div class="d-flex flex-row-reverse">
-                              <div class="p-2">
-                                <b><i>Entered by : T V Ramana</i></b>
-                              </div>
-                            </div>
-                          </div>
                           
                         </div>
                       </div>
@@ -274,14 +224,94 @@ rsco-9a pullchord checked and restored in circuit.</td>
                               
                                 <tr>
                                   <td rowspan="1">OHP</td>
-                                  <td rowspan="1">WOBR ON CO 25</td>
-                                  <td class="text-wrap" rowspan="1">YARD INTERLOCK ZSS ACTED/CAGE GOT STUCKUP</td>
-                                  <td class="text-wrap" rowspan="1">CAGE MADE FREE</td>
+                                  <td rowspan="1">brc on co 33m</td>
+                                  <td class="text-wrap" rowspan="1">bw 1 not running/GUIDE PROBLEM</td>
+                                  <td class="text-wrap" rowspan="1">INFORM TO OPERATION AND MECH.</td>
                                   <td>
-                                    11:20:00
+                                    07:30:00
                                   </td>
                                   <td>
-                                    11:25:00
+                                    07:40:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">OHP</td>
+                                  <td rowspan="1">WOBR ON CO 25</td>
+                                  <td class="text-wrap" rowspan="1">BC NOT WORKING/LUFFING DOWN LIMIT ACTED .</td>
+                                  <td class="text-wrap" rowspan="1">DOWN LIMIT TEMPORARY BYPASSED AND AGAIN KEPT IN CKT.</td>
+                                  <td>
+                                    09:35:00
+                                  </td>
+                                  <td>
+                                    09:45:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">OHP</td>
+                                  <td rowspan="1">BRC ON CO 8A</td>
+                                  <td class="text-wrap" rowspan="1">BE 2 NOT RUNNING/ BW  GOT STUCKUP.</td>
+                                  <td class="text-wrap" rowspan="1">INFORM TO MECH. AND OPE.</td>
+                                  <td>
+                                    11:30:00
+                                  </td>
+                                  <td>
+                                    11:45:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">CHP</td>
+                                  <td rowspan="1">CC 18</td>
+                                  <td class="text-wrap" rowspan="1">ZSS ACTED/HEAVY LOAD ON THE CONVEYOR.</td>
+                                  <td class="text-wrap" rowspan="1">CHECKED  AND FOUND MOTOR IS OK ,MOTOR  RUN IN WITH OUT COUPLING,AND TAKING 41A, INFORM TO MECH.</td>
+                                  <td>
+                                    10:30:00
+                                  </td>
+                                  <td>
+                                    11:00:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">CHP</td>
+                                  <td rowspan="1">SCR 10 ON CC106</td>
+                                  <td class="text-wrap" rowspan="1">LT NOT TAKING PLACE/PCRD TENSION ACTED</td>
+                                  <td class="text-wrap" rowspan="1">TENSION RELEASED .</td>
+                                  <td>
+                                    08:05:00
+                                  </td>
+                                  <td>
+                                    08:15:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">CHP</td>
+                                  <td rowspan="1">SCR 10 ON CC 106</td>
+                                  <td class="text-wrap" rowspan="1">LT END LIMIT BYPASS REQUEST BY OPERATION</td>
+                                  <td class="text-wrap" rowspan="1">BYPASSED</td>
+                                  <td>
+                                    08:30:00
+                                  </td>
+                                  <td>
+                                    08:40:00
                                   </td>
                                   <td rowspan="1"></td>
                                 </tr>
@@ -291,29 +321,13 @@ rsco-9a pullchord checked and restored in circuit.</td>
                                 <tr>
                                   <td rowspan="1">CHP</td>
                                   <td rowspan="1">SCR 5 ON CC32</td>
-                                  <td class="text-wrap" rowspan="1">BC NOT RUNNING/SIGNAL MISSING</td>
-                                  <td class="text-wrap" rowspan="1">COMMUNACATION BIT BYPASSED.</td>
+                                  <td class="text-wrap" rowspan="1">LT NOT TAKING PLACE/PCRD TENSION ACTEDDUE TO MECHANICAL CHAIN PROBLEM</td>
+                                  <td class="text-wrap" rowspan="1">INFORM TO MECH.AND PCRD CABLE WINDING AFTER MECHANICAL CLEARENCE</td>
                                   <td>
-                                    07:15:00
+                                    09:25:00
                                   </td>
                                   <td>
-                                    07:30:00
-                                  </td>
-                                  <td rowspan="1">KEPT IN CKT 1400HRS</td>
-                                </tr>
-                                <!-- Code for items which have more than 1 timing  -->
-                                
-                              
-                                <tr>
-                                  <td rowspan="1">CHP</td>
-                                  <td rowspan="1">SCR  5 ON CC32</td>
-                                  <td class="text-wrap" rowspan="1">BC NOT RUNNING/INTER LOCK ZSS ACTED/CAGE STUCKUP WITH MATERIAL</td>
-                                  <td class="text-wrap" rowspan="1">ZSS CAGE MADE FREE</td>
-                                  <td>
-                                    08:30:00
-                                  </td>
-                                  <td>
-                                    09:00:00
+                                    09:45:00
                                   </td>
                                   <td rowspan="1"></td>
                                 </tr>
@@ -322,14 +336,14 @@ rsco-9a pullchord checked and restored in circuit.</td>
                               
                                 <tr>
                                   <td rowspan="1">CHP</td>
-                                  <td rowspan="1">SCR 3 ON CC35</td>
-                                  <td class="text-wrap" rowspan="1">BC NOT RUNNING/CS ACTED DUE TO CHUTE JAMMING</td>
-                                  <td class="text-wrap" rowspan="1">INFORM TO OPERATION</td>
+                                  <td rowspan="1">SCR 3 ON CC 35</td>
+                                  <td class="text-wrap" rowspan="1">LT NOT TAKING PLACE/DRIVE TRIPPED </td>
+                                  <td class="text-wrap" rowspan="1">RESET DONE</td>
                                   <td>
-                                    12:30:00
+                                    13:10:00
                                   </td>
                                   <td>
-                                    12:40:00
+                                    13:25:00
                                   </td>
                                   <td rowspan="1"></td>
                                 </tr>
@@ -338,14 +352,14 @@ rsco-9a pullchord checked and restored in circuit.</td>
                               
                                 <tr>
                                   <td rowspan="1">CHP</td>
-                                  <td rowspan="1">SCR 3 ON CC35</td>
-                                  <td class="text-wrap" rowspan="1">SLEW NOT WORKING/OIL LEVEL LOW </td>
-                                  <td class="text-wrap" rowspan="1">INFORM TO MECH.</td>
+                                  <td rowspan="1">CC54</td>
+                                  <td class="text-wrap" rowspan="1">TRIPPED ON OLR</td>
+                                  <td class="text-wrap" rowspan="1">RESET DONE</td>
                                   <td>
-                                    13:00:00
+                                    06:30:00
                                   </td>
                                   <td>
-                                    13:15:00
+                                    06:35:00
                                   </td>
                                   <td rowspan="1"></td>
                                 </tr>
@@ -388,12 +402,76 @@ rsco-9a pullchord checked and restored in circuit.</td>
                             
                               
                                 <tr>
-                                  <td rowspan="1">CHP</td>
-                                  <td rowspan="1">SCR 3 on CC 35 B/C</td>
+                                  <td rowspan="1">WT</td>
+                                  <td rowspan="1">OT1 not rotating</td>
+                                  <td class="text-wrap" rowspan="1">Power recycled </td>
+                                  <td class="text-wrap" rowspan="1">Then ok</td>
+                                  <td>
+                                    18:15:00
+                                  </td>
+                                  <td>
+                                    18:25:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">OHP</td>
+                                  <td rowspan="1">BRc on CO 31 B/C </td>
                                   <td class="text-wrap" rowspan="1">OLR acted</td>
                                   <td class="text-wrap" rowspan="1">Reset</td>
                                   <td>
-                                    17:00:00
+                                    17:10:00
+                                  </td>
+                                  <td>
+                                    17:25:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">OHP</td>
+                                  <td rowspan="1">WBR on CO 29 LT </td>
+                                  <td class="text-wrap" rowspan="1">PCRD o/t acted</td>
+                                  <td class="text-wrap" rowspan="1">Released</td>
+                                  <td>
+                                    19:20:00
+                                  </td>
+                                  <td>
+                                    19:35:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">OHP</td>
+                                  <td rowspan="1">CO 25 </td>
+                                  <td class="text-wrap" rowspan="1">OLR acted</td>
+                                  <td class="text-wrap" rowspan="1">Reset</td>
+                                  <td>
+                                    18:15:00
+                                  </td>
+                                  <td>
+                                    21:15:00
+                                  </td>
+                                  <td rowspan="1">3 times</td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">OHP</td>
+                                  <td rowspan="1">CO 48</td>
+                                  <td class="text-wrap" rowspan="1">OLR acted</td>
+                                  <td class="text-wrap" rowspan="1">Reset</td>
+                                  <td>
+                                    17:05:00
                                   </td>
                                   <td>
                                     17:10:00
@@ -405,8 +483,24 @@ rsco-9a pullchord checked and restored in circuit.</td>
                               
                                 <tr>
                                   <td rowspan="1">OHP</td>
-                                  <td rowspan="1">WBR on CO 26 LT</td>
-                                  <td class="text-wrap" rowspan="1">M2 OLR acted</td>
+                                  <td rowspan="1">CO 49 BRS</td>
+                                  <td class="text-wrap" rowspan="1">Sensor problem</td>
+                                  <td class="text-wrap" rowspan="1">Bypassed</td>
+                                  <td>
+                                    15:40:00
+                                  </td>
+                                  <td>
+                                    16:00:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">CHP</td>
+                                  <td rowspan="1">CC 29 F/G</td>
+                                  <td class="text-wrap" rowspan="1">OLR acted</td>
                                   <td class="text-wrap" rowspan="1">Reset</td>
                                   <td>
                                     14:30:00
@@ -420,15 +514,15 @@ rsco-9a pullchord checked and restored in circuit.</td>
                                 
                               
                                 <tr>
-                                  <td rowspan="1">OHP</td>
-                                  <td rowspan="1">CO 48 </td>
-                                  <td class="text-wrap" rowspan="1">OLR acted </td>
+                                  <td rowspan="1">WT</td>
+                                  <td rowspan="1">OT3 </td>
+                                  <td class="text-wrap" rowspan="1">D2 trip</td>
                                   <td class="text-wrap" rowspan="1">Reset</td>
                                   <td>
-                                    19:00:00
+                                    21:35:00
                                   </td>
                                   <td>
-                                    19:10:00
+                                    21:40:00
                                   </td>
                                   <td rowspan="1"></td>
                                 </tr>
@@ -471,81 +565,33 @@ rsco-9a pullchord checked and restored in circuit.</td>
                             
                               
                                 <tr>
-                                  <td rowspan="1">CHP</td>
-                                  <td rowspan="1">CC-38</td>
+                                  <td rowspan="1">WT</td>
+                                  <td rowspan="1">CO-3 BD</td>
                                   <td class="text-wrap" rowspan="1">TRIPPED ON OLR </td>
                                   <td class="text-wrap" rowspan="1">RESET DONE </td>
-                                  <td>
-                                    23:25:00
-                                  </td>
-                                  <td>
-                                    23:30:00
-                                  </td>
-                                  <td rowspan="1"></td>
-                                </tr>
-                                <!-- Code for items which have more than 1 timing  -->
-                                
-                              
-                                <tr>
-                                  <td rowspan="1">CHP</td>
-                                  <td rowspan="1">CC-104 SCR-9</td>
-                                  <td class="text-wrap" rowspan="1">SLEW MCCB TRIPPED </td>
-                                  <td class="text-wrap" rowspan="1">MADE ON AND TESTED </td>
                                   <td>
                                     03:35:00
                                   </td>
                                   <td>
-                                    03:45:00
+                                    03:40:00
                                   </td>
                                   <td rowspan="1"></td>
-                                </tr>
-                                <!-- Code for items which have more than 1 timing  -->
-                                
-                              
-                                <tr>
-                                  <td rowspan="1">WT</td>
-                                  <td rowspan="1">OP-10</td>
-                                  <td class="text-wrap" rowspan="1">NOT MOVING ... IC-2 TRIPPED IN LC10B</td>
-                                  <td class="text-wrap" rowspan="1">IC NOT GETTING ON ... BC MADE ON AND TESTED </td>
-                                  <td>
-                                    02:15:00
-                                  </td>
-                                  <td>
-                                    02:35:00
-                                  </td>
-                                  <td rowspan="1">TO BE CHECKED </td>
                                 </tr>
                                 <!-- Code for items which have more than 1 timing  -->
                                 
                               
                                 <tr>
                                   <td rowspan="1">CHP</td>
-                                  <td rowspan="1">CC-15</td>
-                                  <td class="text-wrap" rowspan="1">BRS NOT RESETTING </td>
-                                  <td class="text-wrap" rowspan="1">TERMINATION TIGHTENED THEN OK </td>
+                                  <td rowspan="1">CC-113A</td>
+                                  <td class="text-wrap" rowspan="1"> TRIPPING ON LOCKED ROTOR </td>
+                                  <td class="text-wrap" rowspan="1">JAMMING IN TAIL END .. INFORMED OPERATION FOR CLEANING ... AFTER CLEANING TESTED OK </td>
                                   <td>
-                                    22:35:00
+                                    23:45:00
                                   </td>
                                   <td>
-                                    22:45:00
+                                    00:30:00
                                   </td>
-                                  <td rowspan="1"></td>
-                                </tr>
-                                <!-- Code for items which have more than 1 timing  -->
-                                
-                              
-                                <tr>
-                                  <td rowspan="1">OHP</td>
-                                  <td rowspan="1">BRC ON CO-31</td>
-                                  <td class="text-wrap" rowspan="1">LT NOT TAKING PLACE </td>
-                                  <td class="text-wrap" rowspan="1">GUIDE PROBLEM AND TRACK JAMMING ... </td>
-                                  <td>
-                                    02:32:00
-                                  </td>
-                                  <td>
-                                    02:47:00
-                                  </td>
-                                  <td rowspan="1"></td>
+                                  <td rowspan="1">NO ELECTRICAL PROBLEM </td>
                                 </tr>
                                 <!-- Code for items which have more than 1 timing  -->
                                 
@@ -556,10 +602,10 @@ rsco-9a pullchord checked and restored in circuit.</td>
                                   <td class="text-wrap" rowspan="2">TRIPPED ON OLR </td>
                                   <td class="text-wrap" rowspan="2">RESET DONE </td>
                                   <td>
-                                    02:38:00
+                                    02:10:00
                                   </td>
                                   <td>
-                                    02:46:00
+                                    02:20:00
                                   </td>
                                   <td rowspan="2"></td>
                                 </tr>
@@ -567,13 +613,125 @@ rsco-9a pullchord checked and restored in circuit.</td>
                                 
                                   <tr>
                                     <td>
-                                       05:40:00
+                                       03:00:00
                                     </td>
                                     <td>
-                                       05:45:00
+                                       03:10:00
                                     </td>
                                   </tr>
                               
+                              
+                                <tr>
+                                  <td rowspan="1">OHP</td>
+                                  <td rowspan="1">CO-26</td>
+                                  <td class="text-wrap" rowspan="1">TRIPPED ON OLR </td>
+                                  <td class="text-wrap" rowspan="1">RESET DONE </td>
+                                  <td>
+                                    00:05:00
+                                  </td>
+                                  <td>
+                                    00:15:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">OHP</td>
+                                  <td rowspan="1">TBS ON CO-22</td>
+                                  <td class="text-wrap" rowspan="1">LBC ZSS PROB DAMAGED </td>
+                                  <td class="text-wrap" rowspan="1">CHANGED </td>
+                                  <td>
+                                    00:15:00
+                                  </td>
+                                  <td>
+                                    00:35:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">CHP</td>
+                                  <td rowspan="1">CC-33 SCR-2</td>
+                                  <td class="text-wrap" rowspan="1">LT NOT WORKING </td>
+                                  <td class="text-wrap" rowspan="1">DRUM SENSOR ACTED RESET DONE </td>
+                                  <td>
+                                    23:40:00
+                                  </td>
+                                  <td>
+                                    23:55:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">CHP</td>
+                                  <td rowspan="1">SCR-9</td>
+                                  <td class="text-wrap" rowspan="1">SLEW MCCB TRIPPED </td>
+                                  <td class="text-wrap" rowspan="1">MADE ON AND TESTED </td>
+                                  <td>
+                                    02:45:00
+                                  </td>
+                                  <td>
+                                    02:55:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">CHP</td>
+                                  <td rowspan="1">SCR-7</td>
+                                  <td class="text-wrap" rowspan="1">BC TRIPPED </td>
+                                  <td class="text-wrap" rowspan="1">RESET DONE </td>
+                                  <td>
+                                    03:35:00
+                                  </td>
+                                  <td>
+                                    03:50:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">CHP</td>
+                                  <td rowspan="1">CC-38</td>
+                                  <td class="text-wrap" rowspan="1">TRIPPED </td>
+                                  <td class="text-wrap" rowspan="1">RESET DONE </td>
+                                  <td>
+                                    04:50:00
+                                  </td>
+                                  <td>
+                                    05:00:00
+                                  </td>
+                                  <td rowspan="1"></td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
+                              
+                                <tr>
+                                  <td rowspan="1">CHP</td>
+                                  <td rowspan="1">SCR-10</td>
+                                  <td class="text-wrap" rowspan="1">ONE PHASE MISSING </td>
+                                  <td class="text-wrap" rowspan="1">HT FUSE BLOWN ...</td>
+                                  <td>
+                                    05:35:00
+                                  </td>
+                                  <td>
+                                    06:00:00
+                                  </td>
+                                  <td rowspan="1">CHECKING GOING ON </td>
+                                </tr>
+                                <!-- Code for items which have more than 1 timing  -->
+                                
                               
                             
                           </tbody>
